@@ -27,12 +27,32 @@ nav {
     border: 1px solid #ccc;
 }
 
+img#sg {
+    height: 50vh;
+    margin-bottom: 1rem;
+}
+
+#sgImgContainer {
+    display: flex;
+}
+
+/* taken from the blank style guide from one of our first lectures */
+code {
+  background-color: #EEE;
+  padding: 0.5rem;
+  display: block;
+}
+
 /* TYPE AND HEADINGS */
 
 p {
     font-size: 1rem;
     color: var(--color-text);
     font-family: var(--font-body);
+}
+
+p .bold {
+    font-weight: 700;
 }
 
 p a {
@@ -114,6 +134,7 @@ input[type="submit"] {
   color: var(--color-BG);
   font-weight: 700;
   cursor: pointer;
+  margin-bottom: 1rem;
 }
 
 input[type="submit"]:hover {
@@ -178,6 +199,15 @@ nav {
 
 /* HOME PAGE CONTAINERS */
 /* I have different styling on my home page from the rest of the page so I defined that here with the #home IDs */
+
+#contactButton {
+    text-decoration-line: none;
+    color: var(--color-text);
+}
+
+#contactButton:hover {
+    text-decoration-line: underline;
+}
 
 #homeContainer {
     box-sizing: border-box;
@@ -259,6 +289,7 @@ body#homePage {
     min-width: 0;
     object-fit: contain;
 }
+
 
 /* if empty, graybox placeholder */
 .projectImageContainer:empty {
