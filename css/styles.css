@@ -64,7 +64,8 @@ h2 {
     margin-top: 3rem;
 }
 
-h3 {
+/* the small gray header. I haven't really used this on the site yet, i dont know if i need another header. */
+h3, dt {
       font-family: var(--font-body);
     font-size: 0.8rem;
     color: #555;
@@ -85,6 +86,7 @@ ol li {
     padding-top: 0.5rem;
 }
 
+/* since all ol li items have a line underneath, but I want a line on top of the first one--so the first-child will have a line on top as well */
 ol li:first-child {
     border-top: 1px solid var(--color-text);
     padding-top: 0.5rem;
@@ -133,6 +135,7 @@ input[type="reset"]:hover {
 
 /* NAVIGATION */
 
+/* the vertically stacked nav bar on the top left side. */
 nav {
     background-color: transparent;
     padding: 1rem;
@@ -152,6 +155,7 @@ nav {
     font-size: 1.2rem;
 }
 
+/* on hover, it gains an underline but it also moves to the right by 10px. will change that probably to use rem later on */
 .navBtn:hover {
     text-decoration-line: underline;
     transform: translateX(10px);
@@ -173,6 +177,7 @@ nav {
 }
 
 /* HOME PAGE CONTAINERS */
+/* I have different styling on my home page from the rest of the page so I defined that here with the #home IDs */
 
 #homeContainer {
     box-sizing: border-box;
@@ -196,6 +201,7 @@ body#homePage {
     justify-content: space-between;
     margin-top: auto;
     position: absolute;
+    left: 0;
     right: 0;
     bottom: 0;
 }
@@ -213,6 +219,7 @@ body#homePage {
     background-color: #eee;
 }
 
+/* title text on home page */
 .accent {
     color:rgb(1, 138, 143);
 }
@@ -228,11 +235,38 @@ body#homePage {
     gap: 2rem;
 }
 
-.projectPage > img {
-    width: 100%;
-    height: auto;
+/* contains images on the left side of the project page */
+.projectImages {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-width: 0;
+    margin-top: 10vh;
 }
 
+/* contains a row of image(s) */
+.projectImageContainer {
+    display: flex;
+    gap: 1rem;
+    height: 80vh;
+    min-width: 0;
+}
+
+.projectImageContainer img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    object-fit: contain;
+}
+
+/* if empty, graybox placeholder */
+.projectImageContainer:empty {
+    border: 1px dashed #ccc;
+    background-color: #f5f5f5;
+}
+
+/* the little overview things that say what my role was and the timespan. they are made in cards in rows of 3. */
 .projectDetailCards {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -240,20 +274,9 @@ body#homePage {
     padding: 0;
 }
 
-.projectDetailCards > div {
-    min-width: 0;
-}
-
+/* the dd = data (ui designer,  6month, etc those ones) */
+/* the dt = title (role, timespan, tools) THIS USES H3 STYLING SO IM MOVING THE DT { } DECLARATION UP TO H3 */
 .projectDetailCards dd {
     margin-inline-start: 0;
-}
-
-@media (max-width: 700px) {
-    .projectPage {
-        grid-template-columns: 1fr;
-    }
-
-    .projectDetailCards {
-        grid-template-columns: 1fr;
-    }
+    font-family: var(--font-body);
 }
