@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>InScope | IAT339 Portfolio</title>
 
     <link href="css/loadfonts.css" rel="stylesheet">
@@ -10,66 +11,75 @@
 </head>
 
 <body>
-    <!-- the whole page -->
-    <div class="projectPage">
-        <!-- the left side of the page (images) -->
-        <div class="projectImages"> 
-            <!-- each .projectImageContainer = a row, which can contain multiple images. these are not bound to any text on the left side which could mess with scaling and mobile views. I have yet to look into accessibility and stuff. -->
-            <div class="projectImageContainer">
-                <img src="img/InScopeHero.png">
-                 <img src="img/InScopeRisk.png">
+    <main class="projectPage projectPageStacked">
+        <a href="index.html" class="navBtn" id="home">&lt; BACK TO HOME</a>
+        <h2>InScope</h2>
+        <div class="projectIntro">
+            <div>
+                <p>A personalized savings partner that helps you visualize your goals, track progress, and learn about the often-overlooked costs of saving for them.</p>
+                <!-- dl = description list -->
+                <dl class="projectDetailCards">
+                    <div>
+                        <!-- dt = description title -->
+                        <dt>Role</dt>
+                        <!-- dd = description details -->
+                        <dd>UI/UX Designer</dd>
+                        <dd>Researcher</dd>
+                    </div>
+                    <div>
+                        <dt>Timespan</dt>
+                        <dd>3 Months</dd>
+                    </div>
+                    <div>
+                        <dt>Tools</dt>
+                        <dd>Figma</dd>
+                    </div>
+                </dl>
+
+                <!-- context -->
+                <h2>Context</h2>
+                <p>InScope is a 3 month product design project in which our task was to research and design a solution to a wicked problem space. My team of 6 chose to design for financial education and helping young Canadians feel more confident in their finances.</p>
+
+                <p>Solutions for this problem space already exist, but interviews with users aged 18-25 revealed that many users don't think they are capable of saving in today's economy, so they don't even try. We identified an opportunity to reduce the perceived difficulty around finances by directly surfacing relevant knowledge when users need it, rather than relying on them to seek it out themselves.</p>
+
+                <p>My team created InScope, a feature expanding on the existing budgeting system in CoastCapital's banking app. InScope is a more powerful version of a budget tracker, helping users make confident financial decisions through personalized savings plans, affordability insights, and financial risk assessments.</p>
             </div>
             <div class="projectImageContainer">
-                <img src="img/InScopeImage2.png">
+                <img src="img/InScopeHero.png" alt="InScope mobile app savings dashboard">
             </div>
-            <!-- blank placeholder, might remove if i dont have more img to add -->
-            <div class="projectImageContainer"></div> 
         </div>
 
-        <!-- entire right side of the page (text) -->
+        <!-- my role -->
         <div>
-            <a href="index.html" class="navBtn" id="home">&lt; BACK TO HOME</a>
-            <h2>InScope</h2>
-            <p>A personalized savings partner that helps you visualize your goals, track progress, and learn about the often-overlooked costs of saving for them.</p>
-            <!-- dl = description list -->
-            <dl class="projectDetailCards">
-                <div>
-                    <!-- dt = description title -->
-                    <dt>Role</dt>
-                    <!-- dd = description details -->
-                    <dd>UI/UX Designer</dd>
-                    <dd>Researcher</dd>
-                </div>
-                <div>
-                    <dt>Timespan</dt>
-                    <dd>3 Months</dd>
-                </div>
-                <div>
-                    <dt>Tools</dt>
-                    <dd>Figma</dd>
-                </div>
-            </dl>
-
-            <!-- context -->
-            <h2>Context</h2>
-            <p>InScope is a 3 month product design project in which our task was to research and design a solution to a wicked problem space. My team of 6 chose to design for financial education and helping young Canadians feel more confident in their finances.</p>
-            
-            <p>Solutions for this problem space already exist, but interviews with users aged 18-25 revealed that many users don't think they are capable of saving in today's economy, so they don't even try. We identified an opportunity to reduce the perceived difficulty around finances by directly surfacing relevant knowledge when users need it, rather than relying on them to seek it out themselves.</p>
-            
-            <p>My team created InScope, a feature expanding on the existing budgeting system in CoastCapital's banking app. InScope is a more powerful version of a budget tracker, helping users make confident financial decisions through personalized savings plans, affordability insights, and financial risk assessments.</p>
-
-            <!-- my role -->
             <h2>My Role</h2>
             <p>I was primarily responsible for creating the UI and visual aesthetics. My goal was to create a user interface that helps users fully understand their finances without overwhelming them.</p>
 
             <p>Part of the project required creating a new visual language that separates our design from the existing language used in Coast Capital's app. Coast Capital uses a stripped-down, utilitarian design, a result of legacy banking infrastructure. To distinguish us from Coast Capital, I explored a modular fin-tech-inspired language to create a more approachable and comforting UI.</p>
 
+            <img class="projectProcessImage" src="img/InScopeImage2.png" alt="Comparison of Coast Capital and InScope visual design">
+
             <p>For example, InScope's UI is divided into modular cards, providing users with key insights right away. I used a deep green colour to convey serenity and quiet growth, while the high-contrast yellow is used for interaction cues. To make financial education feel more approachable and fun, I designed the budgeting process to include interactive sliders and tap-to-reveal cards. These features allow users to explore financial concepts at their own pace and better understand the potential impact of their financial decisions. </p>
 
-            <!-- outcome -->
+            <div class="projectImageContainer">
+                <img src="img/InScopeRisk.png" alt="InScope Risk Radar screen showing savings and financial risks">
+            </div>
+        </div>
+
+        <!-- outcome -->
+        <div>
             <h2>Outcome</h2>
             <p>This project showed me that the visual language can change how a user engages with information. I learned to consider how layout and colour can encourage or discourage certain user behaviours and feelings, and how to take advantage of those when designing a user interface.</p>
         </div>
+
+        <!-- blank placeholder, might remove if i dont have more img to add -->
+        <div class="projectImageContainer"></div>
+    </main>
+
+    <!-- footer -->
+    <div id="footer">
+        <p>IAT339 Portfolio Project © Selina Ling 2026.</p>
+        <p><a href="https://github.com/shwuuh04/339Portfolio" target="_blank">Github</a></p>
+        <p><a href="styleguide.html" target="_blank">Style Guide</a></p>
     </div>
 </body>
 </html>

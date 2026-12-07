@@ -3,10 +3,12 @@
 
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home | IAT339 Portfolio</title>
 
     <link href="css/loadfonts.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
+    <script src="scripts/home.js" defer></script>
 </head>
 
 <body id="homePage">
@@ -15,10 +17,11 @@
     <div id="homeContainer">
         <!-- main navigation in the top-left corner -->
         <nav>
-            <a href="index.html" class="navBtn" id="home">SELINA LING</a>
-            <a href="projectApprentishare.html" class="navBtn">Apprentishare</a>
-            <a href="projectInScope.html" class="navBtn">InScope</a>
-            <a href="styleguide.html" class="navBtn">StyleGuide</a>
+            <a href="index.html" class="navBtn" id="home">HOME</a>
+            <a href="#about" class="navBtn">About Me</a>
+            <a href="#projects" class="navBtn">Projects</a>
+            
+            <a href="#homePage" class="navBtn backToTop" aria-label="Back to top">Back to Top ^</a>
         </nav>
 
         <!-- content on the bottom -->
@@ -26,21 +29,69 @@
             <!-- "no usability without UI" with blue accents on the U and I in usability, and UI itself -->
             <h1>NO <span class="accent">U</span>SAB<span class="accent">I</span>LITY WITHOUT <span class="accent">UI</span></h1>
 
-            <!-- <h1>GOOD <span class="accent">U</span>SAB<span class="accent">I</span>LITY<br>NEEDS GOOD <span class="accent">UI</span></h1> -->
-
-            <div id="placeholderImg"><p>*place a collection of UI elements here*</p></div>
+            <!-- <div id="placeholderImg"><p>*place a collection of UI elements here*</p></div>   -->
         </div>
     </div>
 
-    <h2>About Me | <a href="mailto:xemeraldling@gmail.com" id="contactButton">Contact Me</a></h2>
-    <p>I am a student in the Interactive Arts and Technologies program at Simon Fraser University. With a focus on interaction design, I am interested in exploring how visual design and interaction styles can shape digital experiences. I enjoy experimenting with different ways to create intuitive digital products and seeing how human behaviour and thought processes can be influenced by elements as simple as colour and shape.</p>
-    
+    <section class="homeSection" id="about">
+        <h2>About Me | <a href="mailto:xemeraldling@gmail.com" id="contactButton">Contact Me</a></h2>
+        <p>My name is Selina Ling! I'm a student in the Interactive Arts and Technologies program at Simon Fraser University. With a focus on interaction design, I am interested in exploring how visual design and interaction styles can shape digital experiences. I enjoy experimenting with different ways to create intuitive digital products and seeing how human behaviour and thought processes can be influenced by elements as simple as colour and shape.</p>
+        
+        <p>I'm interested in working on projects that combine thoughtful interaction design with visually engaging interfaces.
+        </p>
 
+        <ul class="skills">
+            <li>UI/UX</li>
+            <li>Interaction Design</li>
+            <li>Mobile Design</li>
+            <li>Wireframing/Prototyping</li>
+            <li>Usability Testing</li>
+        </ul>
+    </section>
+    
+    
+    <section class="homeSection" id="projects">
+        <h2>Projects</h2>
+
+        <ul class="projects">
+            <li>
+                <article class="projectOverview">
+                    <img src="img/ApprentishareHero.png" alt="Apprentishare mobile app trade screen">
+                    <div>
+                        <p class="projectType">Mobile Service Design</p>
+                        <h3><a href="projectApprentishare.html">Apprentishare</a></h3>
+                        <p>A cashless marketplace where beginner apprentices can connect, share advice, and trade services.</p>
+                        <ul class="skills">
+                            <li>UI Design</li>
+                            <li>Mobile Design</li>
+                            <li>Prototyping</li>
+                        </ul>
+                    </div>
+                </article>
+            </li>
+            <li>
+                <article class="projectOverview">
+                    <img src="img/InScopeHero.png" alt="InScope mobile app savings dashboard">
+                    <div>
+                        <p class="projectType">Mobile Product Design</p>
+                        <h3><a href="projectInScope.html">InScope</a></h3>
+                        <p>A personalized savings partner that helps you visualize your goals, track progress, and learn about the often-overlooked costs of saving for them.</p>
+                        <ul class="skills">
+                            <li>UI/UX Design</li>
+                            <li>Research</li>
+                            <li>Mobile Design</li>
+                        </ul>
+                    </div>
+                </article>
+            </li>
+        </ul>
+    </section>
 
     <!-- footer -->
     <div id="footer">
         <p>IAT339 Portfolio Project © Selina Ling 2026.</p>
         <p><a href="https://github.com/shwuuh04/339Portfolio" target="_blank">Github</a></p>
+        <p><a href="styleguide.html" target="_blank">Style Guide</a></p>
     </div>
 
 </body>

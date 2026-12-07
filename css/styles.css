@@ -186,6 +186,30 @@ nav {
     font-size: 1.4rem;
 }
 
+.backToTop {
+    display: none;
+}
+
+#homeContainer nav.is-collapsed {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1;
+    padding: 0;
+}
+
+#homeContainer nav.is-collapsed .navBtn:not(.backToTop) {
+    display: none;
+}
+
+#homeContainer nav.is-collapsed .backToTop {
+    display: block;
+}
+
+#homeContainer nav.is-collapsed .backToTop:hover {
+    transform: none;
+}
+
 /* FOOTER */
 
 #footer {
@@ -199,6 +223,77 @@ nav {
 
 /* HOME PAGE CONTAINERS */
 /* I have different styling on my home page from the rest of the page so I defined that here with the #home IDs */
+
+.homeSection {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+}
+
+.skills li {
+    border: 1px solid rgb(1, 138, 143);
+    border-radius: 999px;
+    color: rgb(1, 138, 143);
+    font-family: var(--font-body);
+    padding: 0.5rem 1rem;
+}
+
+.projects {
+    display: grid;
+    gap: 3rem;
+    list-style: none;
+    padding: 0;
+}
+
+.projectOverview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 2rem;
+}
+
+.projectOverview img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #f5f5f5;
+}
+
+.projectOverview h3 {
+    margin: 0;
+    color: var(--color-text);
+    font-family: Oswald, sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.projectOverview h3 a {
+    color: inherit;
+}
+
+.projectType {
+    color: #555;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+@media (max-width: 700px) {
+    .projectOverview {
+        grid-template-columns: 1fr;
+    }
+}
 
 #contactButton {
     text-decoration-line: none;
@@ -231,9 +326,14 @@ body#homePage {
     justify-content: space-between;
     margin-top: auto;
     position: absolute;
-    left: 0;
-    right: 0;
+    left: 10%;
+    right: 10%;
     bottom: 0;
+}
+
+#homeContent h1 {
+    flex: 1;
+    min-width: 0;
 }
 
 #homeContent p {
@@ -263,6 +363,74 @@ body#homePage {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: 2rem;
+}
+
+.projectPageStacked {
+    display: block;
+}
+
+.projectProcessImage {
+    display: block;
+    width: 50%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.challengeFigure {
+    width: 50%;
+    margin: 1rem auto;
+}
+
+.challengeFigure .projectProcessImage {
+    width: 100%;
+}
+
+.challengeFigure figcaption {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    margin-bottom: 1rem;
+}
+
+.projectIntro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 2rem;
+}
+
+.projectPageStacked .projectIntro .projectImageContainer {
+    margin: 0;
+    justify-content: center;
+}
+
+.projectPageStacked .projectIntro .projectImageContainer img {
+    width: 90%;
+    max-height: 63vh;
+}
+
+@media (max-width: 700px) {
+    .projectIntro {
+        grid-template-columns: 1fr;
+    }
+
+    .projectIntro .projectDetailCards {
+        grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+    }
+}
+
+.projectPageStacked .projectImageContainer {
+    height: auto;
+    margin: 2rem 0;
+}
+
+.projectPageStacked .projectImageContainer img {
+    height: auto;
+    max-height: 70vh;
+}
+
+.projectPageStacked .projectImageContainer:empty {
+    min-height: 10rem;
 }
 
 /* contains images on the left side of the project page */
