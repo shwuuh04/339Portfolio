@@ -377,18 +377,23 @@ body#homePage {
     margin: 0 auto;
 }
 
-.challengeFigure {
+figure {
     width: 50%;
     margin: 1rem auto;
 }
 
-.challengeFigure .projectProcessImage {
+figure img,
+figure .projectProcessImage {
+    display: block;
     width: 100%;
+    max-width: 100%;
+    height: auto;
 }
 
-.challengeFigure figcaption {
-    color: var(--color-text);
+figcaption {
+    color: #555;
     font-family: var(--font-body);
+    font-size: 0.85rem;
     margin-bottom: 1rem;
 }
 
@@ -407,6 +412,15 @@ body#homePage {
 .projectPageStacked .projectIntro .projectImageContainer img {
     width: 90%;
     max-height: 63vh;
+}
+
+.projectPageStacked .projectIntro .projectImageContainer figure {
+    width: 90%;
+    margin: 0;
+}
+
+.projectPageStacked .projectIntro .projectImageContainer figure img {
+    width: 100%;
 }
 
 @media (max-width: 700px) {
