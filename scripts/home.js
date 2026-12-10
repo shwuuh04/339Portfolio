@@ -29,3 +29,4 @@ window.addEventListener('resize', updateNavigation);
 window.addEventListener('load', updateNavigation);
 window.addEventListener('pageshow', updateNavigation);
 updateNavigation();
+

@@ -539,3 +539,18 @@ figcaption {
     margin-inline-start: 0;
     font-family: var(--font-body);
 }
+
+/* mobile view */
+@media screen and (max-width: 800px) {
+     /* adjust the header fontsize for mobile view */
+    #homeContent h1 {
+        font-size: 5rem;
+    }
+
+     /* change nav buttons from vertical to horizontal layout */
+    #homeContainer nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+}
