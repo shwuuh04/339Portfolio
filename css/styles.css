@@ -186,6 +186,14 @@ nav {
     font-size: 1.4rem;
 }
 
+#homeContainer nav .navBtn#home {
+    font-size: 1.4rem;
+}
+
+.projectNav .navBtn#home {
+    font-size: 1.2rem;
+}
+
 .backToTop {
     display: none;
 }
@@ -207,6 +215,44 @@ nav {
 }
 
 #homeContainer nav.is-collapsed .backToTop:hover {
+    transform: none;
+}
+
+/* PROJECT PAGE NAVIGATION */
+
+.projectNav {
+    background-color: transparent;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1.5rem;
+    width: fit-content;
+    margin: 0;
+}
+
+.projectNav .backToTop {
+    display: none;
+}
+
+.projectNav.is-collapsed {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1;
+    padding: 0;
+}
+
+.projectNav.is-collapsed .navBtn:not(.backToTop) {
+    display: none;
+}
+
+.projectNav.is-collapsed .backToTop {
+    display: block;
+}
+
+.projectNav.is-collapsed .backToTop:hover {
     transform: none;
 }
 
