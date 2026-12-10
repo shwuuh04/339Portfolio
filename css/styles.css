@@ -194,30 +194,6 @@ nav {
     font-size: 1.2rem;
 }
 
-.backToTop {
-    display: none;
-}
-
-#homeContainer nav.is-collapsed {
-    position: fixed;
-    top: 1rem;
-    left: 1rem;
-    z-index: 1;
-    padding: 0;
-}
-
-#homeContainer nav.is-collapsed .navBtn:not(.backToTop) {
-    display: none;
-}
-
-#homeContainer nav.is-collapsed .backToTop {
-    display: block;
-}
-
-#homeContainer nav.is-collapsed .backToTop:hover {
-    transform: none;
-}
-
 /* PROJECT PAGE NAVIGATION */
 
 .projectNav {
@@ -230,30 +206,6 @@ nav {
     gap: 1.5rem;
     width: fit-content;
     margin: 0;
-}
-
-.projectNav .backToTop {
-    display: none;
-}
-
-.projectNav.is-collapsed {
-    position: fixed;
-    top: 1rem;
-    left: 1rem;
-    z-index: 1;
-    padding: 0;
-}
-
-.projectNav.is-collapsed .navBtn:not(.backToTop) {
-    display: none;
-}
-
-.projectNav.is-collapsed .backToTop {
-    display: block;
-}
-
-.projectNav.is-collapsed .backToTop:hover {
-    transform: none;
 }
 
 /* FOOTER */
@@ -383,7 +335,7 @@ body#homePage {
 }
 
 #homeContent p {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
 }
 
 #placeholderImg {
@@ -474,6 +426,10 @@ figcaption {
         grid-template-columns: 1fr;
     }
 
+    .projectIntro .projectImageContainer {
+        grid-row: 1;
+    }
+
     .projectIntro .projectDetailCards {
         grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
     }
@@ -493,7 +449,7 @@ figcaption {
     min-height: 10rem;
 }
 
-/* contains images on the left side of the project page */
+/* contains images on the left side of the project section on home page */
 .projectImages {
     display: flex;
     flex-direction: column;
@@ -540,6 +496,13 @@ figcaption {
     font-family: var(--font-body);
 }
 
+@media screen and (min-width: 801px) {
+    /* the hamburger is a mobile-only navigation control */
+    .icon {
+        display: none;
+    }
+}
+
 /* mobile view */
 @media screen and (max-width: 800px) {
      /* adjust the header fontsize for mobile view */
@@ -547,10 +510,44 @@ figcaption {
         font-size: 5rem;
     }
 
-     /* change nav buttons from vertical to horizontal layout */
-    #homeContainer nav {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
+    /* hamburger icon styling */
+    .icon {
+        display: block;
+        align-self: flex-start;
+        font-size: 1.5rem;
+        color: var(--color-text);
+        line-height: 1;
+        background: transparent;
+        border: 0;
+        cursor: pointer;
+        padding: 1rem;
     }
+
+     /* hide the home,about,projects button from view on mobile */
+    #homeContainer nav {
+        display: none;
+    }
+
+    #homeContainer nav.is-open {
+        display: flex;
+    }
+
+    #footer {
+        display: block;
+        text-align: center;
+    }
+
+    .projectIntro {
+        flex-direction: column-reverse;
+    }
+
+    .projectDetailCards {
+        gap: 0.5rem;
+    }
+
+    figure {
+    width:100%;
+    margin: 1rem auto;
+}
+
 }
