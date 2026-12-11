@@ -3,10 +3,13 @@
 
 <head>
     <meta charset="utf-8">
-    <title>IAT339 Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StyleGuide | IAT339 Portfolio</title>
 
     <link href="css/loadfonts.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
+    <script src="scripts/hamburger.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 
 <body id="sg">
@@ -17,97 +20,170 @@
 
     <h3>Paragraph Text</h3>
     <p>This is an example of text that is used in a paragraph.</p>
-    <pre>
-    <code>
+    <pre><code>
 &lt;p&gt;This is an example of text that is used in a paragraph.&lt;/p&gt;
-    </code>
-    </pre>
+    </code></pre>
     
     <h3>In-text Link</h3>
     <p>This is an example of a <a href="">clickable link</a> in text.</p>
-    <pre>
-    <code>
+    <pre><code>
 &lt;p&gt;This is an example of a &lt;a href=""&gt;clickable link&lt;/a&gt; in text.&lt;/p&gt;
-    </code>
-    </pre>
+    </code></pre>
     
     <h3>Text Headers</h3> 
     <h1 id="sg">HEADING 1</h1>
     <h2>Heading 2</h2>
     <h3>Heading 3</h3>
-    <pre>
-    <code>
+    <pre><code>
 &lt;h1 id="sg"&gt;HEADING 1&lt;/h1&gt;
 &lt;h2&gt;Heading 2&lt;/h2&gt;
 &lt;h3&gt;Heading 3&lt;/h3&gt;
-    </code>
-    </pre>
+    </code></pre>
 
     <h3>Sample Buttons</h3>
-    <input type="submit" value="Submit">
-    <input type="reset" value="Reset">
+    <h2><a href="mailto:xemeraldling@gmail.com" id="contactButton">Contact Button</a></h2>
     <a href="" class="navBtn">Navigation Button</a>
-    <pre>
-    <code>
-&lt;input type="submit" value="Submit"&gt;
-&lt;input type="reset" value="Reset"&gt;
+    <pre><code>
+&lt;h2&gt;&lt;a href="mailto:xemeraldling@gmail.com" id="contactButton"&gt;Contact Button&lt;/a&gt;&lt;/h2&gt;
 &lt;a href="" class="navBtn"&gt;Navigation Button&lt;/a&gt;
-    </code>
-    </pre>
+    </code></pre>
     
-    <h3>Images</h3> 
-    <div id="sgImgcontainer">
-        <img src="img/InScopeRisk.png" id="sg">
-        <img src="img/InScopeHero.png" id="sg">
-    </div>
-    <pre>
-    <code>
-&lt;div id="sgImgcontainer"&gt;
-   &lt;img src="img/InScopeRisk.png" id="sg"&gt;
-   &lt;img src="img/InScopeHero.png" id="sg"&gt;
-&lt;/div&gt;
-    </code>
-    </pre>
-
 <h2>COMPONENTS</h2>
 
-    <h3>Main Navigation</h3>
-    <nav id="sg">
-        <a href="index.html" class="navBtn" id="home">SELINA</a>
-        <a href="projectApprentishare.html" class="navBtn">Apprentishare</a>
-        <a href="projectInScope.html" class="navBtn">InScope</a>
-        <a href="styleguide.html" class="navBtn">StyleGuide</a>
-    </nav>
-    <pre>
-    <code>
-&lt;nav id="sg"&gt;
-    &lt;a href="index.html" class="navBtn"&gt;SELINA&lt;/a&gt;
-    &lt;a href="projectApprentishare.html" class="navBtn"&gt;Apprentishare&lt;/a&gt;
-    &lt;a href="projectInScope.html" class="navBtn"&gt;InScope&lt;/a&gt;
-    &lt;a href="styleguide.html" class="navBtn"&gt;StyleGuide&lt;/a&gt;
-&lt;/nav&gt;
-    </code>
-    </pre>
+    <h3>Pills</h3>
+<ul class="skills">
+            <li>UI/UX</li>
+            <li>Interaction Design</li>
+            <li>Mobile Design</li>
+            <li>Wireframing/Prototyping</li>
+            <li>Usability Testing</li>
+        </ul>
+    <pre><code>
+&lt;ul class="skills"&gt;
+    &lt;li&gt;UI/UX&lt;/li&gt;
+    &lt;li&gt;Interaction Design&lt;/li&gt;
+    &lt;li&gt;Mobile Design&lt;/li&gt;
+    &lt;li&gt;Wireframing/Prototyping&lt;/li&gt;
+    &lt;li&gt;Usability Testing&lt;/li&gt;
+&lt;/ul&gt;
+    </code></pre>
 
-    <h3>Lists</h3>
-    <ol>
-        <li>Item</li>
-        <li>Item</li>
-        <li>Item</li>
-        <li>Item</li>
-        <li>Item</li>
-    </ol>
-    <pre>
-    <code>
-&lt;ol&gt;
-    &lt;li&gt;Item&lt;/li&gt;
-    &lt;li&gt;Item&lt;/li&gt;
-    &lt;li&gt;Item&lt;/li&gt;
-    &lt;li&gt;Item&lt;/li&gt;
-    &lt;li&gt;Item&lt;/li&gt;
-&lt;/ol&gt;
-    </code>
-    </pre>
+    <h3>Main Navigation</h3>
+    <nav id="mainNavigation">
+        <a href="index.html" class="navBtn" id="home">HOME</a>
+        <a href="#about" class="navBtn">About Me</a>
+        <a href="#projects" class="navBtn">Projects</a>
+    </nav>
+    <pre><code>
+&lt;nav id="mainNavigation"&gt;
+    &lt;a href="index.html" class="navBtn" id="home"&gt;HOME&lt;/a&gt;
+    &lt;a href="#about" class="navBtn"&gt;About Me&lt;/a&gt;
+    &lt;a href="#projects" class="navBtn"&gt;Projects&lt;/a&gt;
+&lt;/nav&gt;
+    </code></pre>
+
+    <h3>Mobile Hamburger Navigation</h3>
+    <button type="button" class="iconSG" aria-controls="styleguideNavigation" aria-expanded="false" aria-label="Toggle navigation" onclick="hamburgerToggle(this)">
+        <i class="fa fa-bars" aria-hidden="true"></i>
+    </button>
+    <nav id="styleguideNavigation">
+        <a href="index.html" class="navBtn">HOME</a>
+        <a href="#about" class="navBtn">About Me</a>
+        <a href="#projects" class="navBtn">Projects</a>
+    </nav>
+    <pre><code>
+&lt;button type="button" class="iconSG" aria-controls="styleguideNavigation" aria-expanded="false" aria-label="Toggle navigation" onclick="hamburgerToggle(this)"&gt;
+    &lt;i class="fa fa-bars" aria-hidden="true"&gt;&lt;/i&gt;
+&lt;/button&gt;
+&lt;nav id="styleguideNavigation"&gt;
+    &lt;a href="index.html" class="navBtn"&gt;HOME&lt;/a&gt;
+    &lt;a href="#about" class="navBtn"&gt;About Me&lt;/a&gt;
+    &lt;a href="#projects" class="navBtn"&gt;Projects&lt;/a&gt;
+&lt;/nav&gt;
+    </code></pre>
+
+    <h3>Project Card</h3>
+    <ul class="projects">
+        <li>
+            <article class="projectOverview">
+                <img src="img/ApprentishareHero.png" alt="Apprentishare mobile app trade screen">
+                <div>
+                    <p class="projectType">Project Category</p>
+                    <h3><a href="projectApprentishare.html">Project Name</a></h3>
+                    <p>A one-liner describing what the project is about.</p>
+                    <ul class="skills">
+                        <li>Skill 1</li>
+                        <li>Skill 2</li>
+                        <li>Skill 3</li>
+                    </ul>
+                </div>
+            </article>
+        </li>
+    </ul>
+    <pre><code>
+&lt;ul class="projects"&gt;
+    &lt;li&gt;
+        &lt;article class="projectOverview"&gt;
+            &lt;img src="img/ApprentishareHero.png" alt="Apprentishare mobile app trade screen"&gt;
+            &lt;div&gt;
+                &lt;p class="projectType"&gt;Project Category&lt;/p&gt;
+                &lt;h3&gt;&lt;a href="projectApprentishare.html"&gt;Project Name&lt;/a&gt;&lt;/h3&gt;
+                &lt;p&gt;A one-liner describing what the project is about.&lt;/p&gt;
+                &lt;ul class="skills"&gt;
+                    &lt;li&gt;Skill 1&lt;/li&gt;
+                    &lt;li&gt;Skill 2&lt;/li&gt;
+                    &lt;li&gt;Skill 3&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+        &lt;/article&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;
+    </code></pre>
+
+    <h3>Figures</h3>
+    <figure>
+        <figcaption>Caption describing the figure.</figcaption>
+        <img src="img/ApprentishareHero.png" alt="Apprentishare mobile app trade screen">
+        
+    </figure>
+    <pre><code>
+&lt;figure&gt;
+    &lt;img src="img/ApprentishareHero.png" alt="Apprentishare mobile app trade screen"&gt;
+    &lt;figcaption&gt;Caption describing the figure.&lt;/figcaption&gt;
+&lt;/figure&gt;
+    </code></pre>
+
+    <h3>Project Overview Cards</h3>
+    <dl class="projectDetailCards">
+        <div>
+            <dt>Role</dt>
+            <dd>UI Designer</dd>
+        </div>
+        <div>
+            <dt>Timespan</dt>
+            <dd>3 Months</dd>
+        </div>
+        <div>
+            <dt>Tools</dt>
+            <dd>Figma</dd>
+        </div>
+    </dl>
+    <pre><code>
+&lt;dl class="projectDetailCards"&gt;
+    &lt;div&gt;
+        &lt;dt&gt;Role&lt;/dt&gt;
+        &lt;dd&gt;UI Designer&lt;/dd&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+        &lt;dt&gt;Timespan&lt;/dt&gt;
+        &lt;dd&gt;3 Months&lt;/dd&gt;
+    &lt;/div&gt;
+    &lt;div&gt;
+        &lt;dt&gt;Tools&lt;/dt&gt;
+        &lt;dd&gt;Figma&lt;/dd&gt;
+    &lt;/div&gt;
+&lt;/dl&gt;
+    </code></pre>
 
     <h3>Footer</h3>
     <div id="footer">
@@ -115,15 +191,79 @@
         <p><a href="https://github.com/shwuuh04/339Portfolio" target="_blank">Github</a></p>
         <p><a href="index.html">Return to main webpage</a></p>
     </div>
-    <pre>
-    <code>
+    <pre><code>
 &lt;div id="footer"&gt;
     &lt;p&gt;IAT339 Portfolio Project © Selina Ling 2026.&lt;/p&gt;
     &lt;p&gt;&lt;a href="https://github.com/shwuuh04/339Portfolio" target="_blank"&gt;Github&lt;/a&gt;&lt;/p&gt;
     &lt;p&gt;&lt;a href="index.html"&gt;Return to main webpage&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
-    </code>
-    </pre>
+    </code></pre>
 
+    
+    <h2>BRANDING</h2>
+
+    <h3>Fonts</h3>
+    <h1 id="sg">Heading 1: Oswald</h1>
+    <h2>Heading 2: Oswald</h2>
+    <h3>Heading 3: Montserrat</h3>
+    <p>Paragraphs: Montserrat</p>
+    <a href="" class="navBtn" id="home">Navigation: MonospaceTypewriter</a>
+
+    <h3>Colours</h3>
+    <ul class="colourPalette">
+        <li>
+            <span class="colourSwatch" style="--swatch-colour: #000000;" aria-hidden="true"></span>
+            <span class="colourName">Black</span>
+            <span class="colourHex">#000000</span>
+            <span class="colourHex">Text and headers</span>
+        </li>
+        <li>
+            <span class="colourSwatch" style="--swatch-colour: #FFFFFF;" aria-hidden="true"></span>
+            <span class="colourName">White</span>
+            <span class="colourHex">#FFFFFF</span>
+            <span class="colourHex">Background</span>
+        </li>
+        <li>
+            <span class="colourSwatch" style="--swatch-colour: #018A8F;" aria-hidden="true"></span>
+            <span class="colourName">Teal</span>
+            <span class="colourHex">#018A8F</span>
+            <span class="colourHex">Accents and pills</span>
+        </li>
+        <li>
+            <span class="colourSwatch" style="--swatch-colour: #555555;" aria-hidden="true"></span>
+            <span class="colourName">Dark grey</span>
+            <span class="colourHex">#555555</span>
+            <span class="colourHex">Subheaders</span>
+        </li>
+        <li>
+            <span class="colourSwatch" style="--swatch-colour: #EEEEEE;" aria-hidden="true"></span>
+            <span class="colourName">Light grey</span>
+            <span class="colourHex">#EEEEEE</span>
+            <span class="colourHex">Image Backgrounds</span>
+        </li>
+    </ul>
+
+    <h3>Images and Icons</h3>
+    <div id="sgImgContainer">
+        <div class="sgImageExample">
+            <p class="projectType">Full Image</p>
+            <img src="img/ApprentishareChallenge1.png" class="sgFullImage" alt="Apprentishare challenge process screens">
+        </div>
+        <div class="sgImageExample">
+            <p class="projectType">Image with Background</p>
+            <img src="img/InScopeHero.png" class="sgBackgroundImage" alt="InScope mobile app savings dashboard">
+        </div>
+    </div>
+
+    <h3>Citations</h3>
+    <p>All citations and references are included on the <a href="citations.html">Citations Page</a>.</p>
+
+    <!-- real footer -->
+    <div id="footer">
+        <p>IAT339 Portfolio Project © Selina Ling 2026.</p>
+        <p><a href="https://github.com/shwuuh04/339Portfolio" target="_blank">Github</a></p>
+        <p><a href="citations.html">Citations</a></p>
+        <p><a href="index.html">Return to main webpage</a></p>
+    </div>
 </body>
 </html>
